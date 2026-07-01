@@ -24,3 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.book-appointment-btn {
+  position: relative;
+  bottom: 0;
+  transition: bottom 0.3s cubic-bezier(0.16, 1, 0.3, 1); 
+}
+
+.book-appointment-btn:hover {
+  bottom: 10px;
+}
